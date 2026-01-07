@@ -1,0 +1,137 @@
+:root {
+    --bg-color: #050a14;
+    --primary-blue: #007aff;
+    --emerald: #10b981;
+    --text-white: #ffffff;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    height: 100%;
+    overflow: hidden;
+}
+
+.support-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: space-between;
+    padding: 0 10%;
+    background: radial-gradient(circle at top right, #001f3f, transparent);
+}
+
+.nav {
+    padding: 30px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--primary-blue);
+}
+
+.hero-section {
+    text-align: center;
+}
+
+.main-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+.highlight {
+    color: var(--primary-blue);
+    text-shadow: 0 0 20px rgba(0, 122, 255, 0.4);
+}
+
+.sub-text {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    max-width: 500px;
+    margin: 0 auto 40px;
+}
+
+/* WHATSAPP BUTTON STYLE */
+.support-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    padding: 2px;
+    border-radius: 50px;
+    transition: transform 0.3s ease;
+}
+
+.support-btn:hover {
+    transform: scale(1.05);
+}
+
+.inner-btn {
+    background: var(--bg-color);
+    padding: 15px 35px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.inner-btn i {
+    font-size: 24px;
+    color: #25d366;
+}
+
+.inner-btn span {
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+}
+
+/* ONLINE STATUS */
+.status {
+    margin-top: 25px;
+    font-size: 0.9rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: var(--emerald);
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 10px var(--emerald);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+footer {
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #334155;
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 600px) {
+    .main-title { font-size: 2.5rem; }
+    .support-container { padding: 0 5%; }
+}
